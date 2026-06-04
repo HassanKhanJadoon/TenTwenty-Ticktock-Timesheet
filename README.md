@@ -5,7 +5,7 @@ technical assessment. It implements the full flow from the Figma design: a
 login screen, a dashboard listing weekly timesheets, a per-week detail view, and
 an add/edit entry modal — all backed by internal API routes over mock data.
 
-- **Live demo:** _<add your Vercel URL here>_
+- **Live demo:** https://ten-twenty-ticktock-timesheet.vercel.app
 - **Design:** TenTwenty Frontend Exam 2026 — Technical Dashboard (Figma)
 
 ---
@@ -177,15 +177,6 @@ npm test
   restart / serverless cold start — expected for a mock backend.
 - **Design colours** are captured as Tailwind tokens in `globals.css`, so the
   whole theme can be adjusted from one place.
-
----
-
-## Deployment (Vercel)
-
-1. Push the repo to GitHub.
-2. Import it into Vercel (it auto-detects Next.js).
-3. Add an **`AUTH_SECRET`** environment variable (a long random string).
-4. Deploy.
 
 ---
 
