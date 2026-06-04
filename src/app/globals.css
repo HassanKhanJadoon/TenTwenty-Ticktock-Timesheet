@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens — extracted from the TenTwenty "ticktock" Figma.
+ * Centralised here so the whole UI can be re-themed from one place.
+ */
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  /* Brand */
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-primary-light: #eaf1ff;
+
+  /* Text */
+  --color-ink: #111827;
+  --color-body: #1f2937;
+  --color-muted: #6b7280;
+  --color-faint: #9ca3af;
+
+  /* Lines / surfaces */
+  --color-line: #e5e7eb;
+  --color-line-strong: #d1d5db;
+  --color-page: #f7f8fa;
+
+  /* Progress */
+  --color-progress: #f97316;
+}
+
+/* Tailwind v4 defaults borders to currentColor — restore a neutral default. */
+@layer base {
+  *,
+  ::after,
+  ::before {
+    border-color: var(--color-line);
+  }
+
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+}
